@@ -2,7 +2,7 @@
 If we have a single item say a u64 or a u32 or a < 16 byte string we're imminently in trouble.
 aHash works by taking:
 
-`aes( aes( aes(block1) ^ block2) ^ block3 ) ^ block4` etc and then finally doing `aes(aes(encodedData))` to get the final hash. So if we're limited to one block, then the process amounts to `aes(aes(someUnknownValue ^ data))` which is fully reversible, so there is no opportunity to induce a full collision. 
+`aes( aes( aes(block1) ^ block2) ^ block3 ) ^ block4` etc and then finally doing `aes(aes(encodedData))` to get the final hash. So if we're limited to one block, then the process amounts to `aes(aes(someValue ^ data))` which is fully reversible, so there is no opportunity to induce a full collision. 
 
 Wheat's more two rounds of AES will fully defuse the input, leaving the output totally unpredictable, ruling out even a partial collision. 
 
