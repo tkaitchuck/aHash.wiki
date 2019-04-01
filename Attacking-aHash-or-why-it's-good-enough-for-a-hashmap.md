@@ -36,4 +36,4 @@ This means that they could produce 2 32byte inputs that have a 1/4 change of bot
 
 So even with such an attack to produce 1024 collisions (the point where it just barely would start to impact latency) the odds of the attack working are less than 1 in a million, and it would require transmitting 16MB of data. 
 
-So even with a very strong attack on AES, it would unlikely lead to no practical DOS attacks on aHash based HashMaps.
+So even with a very strong attack on AES, it would lead to no practical DOS attacks on aHash based HashMaps.
