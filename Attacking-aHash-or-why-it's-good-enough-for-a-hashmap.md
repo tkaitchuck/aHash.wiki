@@ -30,10 +30,10 @@ If it were possible to predict which bits need to be modified in the second bloc
 # Limitations on severity of an attack.
 Supposing someone came up with a better than random guessing version of this attack. How many values could they create that collided with the same key?
 
-Suppose for example that instead of 1 in 2^32 probability of canceling out the change from the previous block someone found a way to reduce this to 1/4. This would probably be a big deal in terms of attacking AES and it would certainly make the news. But what would it mean for aHash.
+Suppose for example that instead of 1/2^32 probability of canceling out the change from the previous block someone found a way to reduce this to 1/4. This would probably be a big deal in terms of attacking AES and it would certainly make the news. But what would it mean for aHash?
 
-This means that they could produce 2 32byte inputs that have a 1/4 change of both colliding, or 4 64byte inputs that have a 1/16 chance of all colliding. (Assuming the 1/4th probability is correlated, which is generous), etc.
+This means that they could produce 2 32byte inputs that have a 1/4 change of both colliding, or 4 64byte inputs that have a 1/16 chance of all colliding, etc. (Assuming the 1/4th probability is correlated, which is generous)
 
-So even with such an attack to produce 1024 collisions (the point where it just barely would start to impact latency) the odds of the attack working are less than 1 in a million, and it would require transmitting 16MB of data. 
+Even with such an attack to produce 1024 collisions (the point where it just barely would start to impact latency) the odds of the attack working are less than 1 in a million, and it would require transmitting 16MB of data. 
 
 So even with a very strong attack on AES, it would lead to no practical DOS attacks on aHash based HashMaps.
