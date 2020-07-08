@@ -39,3 +39,8 @@ In the case of hashing algorithms this is done to try to a way to provide input 
 
 
 ...
+![Empty array](https://docs.google.com/drawings/d/e/2PACX-1vQL3iEYBwOs-HAFTnizKIJq-E7RnZxkVRhtxTNUO2oN4YCth89uU2B0b1luqP16WSUS7TGY-k6KYPxn/pub?w=960&h=720)
+![Step 1](https://docs.google.com/drawings/d/e/2PACX-1vRZKfq376AjMi3iYlCCpgSnc5N2xBASPt3qWNfnu1qFNdtTS18OrF0BFpgP9Sext-o1S6jhXkXwHXsu/pub?w=960&h=720)
+![Step 2](https://docs.google.com/drawings/d/e/2PACX-1vTrsGM8cuQn5kReEjMS2FwrkDyKUoXuAb2ScRuJiy-2H8zn9MH0xhyOzDXa3_EGb98Z0lc7niuz4YJt/pub?w=960&h=720)
+![Step 3](https://docs.google.com/drawings/d/e/2PACX-1vTYMFZsy51YHfnpa72dmAYktBjt8Gk7NhXvkM3V0vZWKkRJV7yhnJdTKkQL_eP98VirmQvWd6kSlcJ-/pub?w=960&h=720)
+![step 4](https://docs.google.com/drawings/d/e/2PACX-1vRTPt_3ZjEtEV0RzITdM-4j4Jjhc6SPER-Ya5t2lGj2Af-PR3zSaRIWztjit-NasMsy_1mRq2dIN7NO/pub?w=960&h=720)
