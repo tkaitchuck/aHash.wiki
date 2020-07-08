@@ -5,7 +5,7 @@ This is done as follows:
 1. The new data is xored with the current state.
 1. The resulting value is converted to a 128 bit number (with the upper 64 bits zeros)
 1. The value is multiplied by a constant. (A [safe prime](https://en.wikipedia.org/wiki/Safe_prime))
-1. The resulting upper 64 bits are added to the resulting lower 64 bits and stored as the new state.
+1. The resulting upper 64 bits are xored with the resulting lower 64 bits and stored as the new state.
 
 This has the goal of updating the buffer with a single multiply. FxHash does also uses a single multiply but is vulnerable to attack. To avoid this input needs to be masked to with an unpredictable value. This is what the xor in the first step achieves. 
 
@@ -27,3 +27,11 @@ attacker somehow knew part of (but not all) the contents of the buffer before ha
 they would not be able to predict any of the bits in the buffer at the end.
 
 This also makes a good scrambling function. It is similar to a it helps to understand [multiply-with-carry PRNG](https://en.wikipedia.org/wiki/Multiply-with-carry_pseudorandom_number_generator) If the multiple is chosen well, this creates a long period, decent quality PRNG. The update function is equivalent to this except the `buffer`/`state` is being xored with each new block of data. In the event that data is all zeros, it is exactly equivalent to a MWC PRNG.
+
+# Finalization
+
+After the input has all been read in, the finalization step proceeds by performing this same operation using a random 64 bit key. (Similar to the above except the key takes the place of the next 64bits of data).
+
+As outlined above this fully diffuses the state and the key across all bits of the output. 
+
+Finally a data dependent rotation is preformed. So in addition to having the state fully defused across the output, output bits from different inputs do not align with one another.
