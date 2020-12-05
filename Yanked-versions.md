@@ -1,0 +1,4 @@
+Some versions on Crates.io have been yanked. Below is a listing as to why:
+* The versions in `0.1.*` and `0.2.*` below `0.2.19` were yanked due to [this issue](https://github.com/tkaitchuck/aHash/issues/49) which caused them to not compile with newer versions of the const-random package.
+* The versions in 0.3.* that are < 0.3.5 were yanked due to a subtle quality problem which could in theory be used by an adversary with full control over the input to produce a partial collision of the lower 32 bits of the hash by guessing with a 1 in 4096 chance. This is not likely be usable as a practical attack because aside from the probability, the Rust hashmap implementation by default uses the upper byte to resolve collisions without resorting to an equality comparison. Nevertheless the were pulled to avoid the possibility.
+* Versions 0.5.8 and 0.6.0 were yanked due to compile errors when building for some no-std platforms. 
