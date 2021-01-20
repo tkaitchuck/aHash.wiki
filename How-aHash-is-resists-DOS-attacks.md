@@ -77,7 +77,7 @@ Given this an attacker would at best be forced to have the next block of input f
 
 ![step 4](https://docs.google.com/drawings/d/e/2PACX-1vRTPt_3ZjEtEV0RzITdM-4j4Jjhc6SPER-Ya5t2lGj2Af-PR3zSaRIWztjit-NasMsy_1mRq2dIN7NO/pub?w=960&h=720)
 
-Now the differential is fully defused across all bits of the upper portion of the state, and every bit in the upper portion of the state is dependent on every bit in the initial input. So there is know way to 'cancel' out the differential by any way short of guessing or knowing the key for the upper portion of the state. Furthermore there is at most a 1 in 256 chance that a such a pattern even exists at this stage.
+Now the differential is fully defused across all bits of the upper portion of the state, and every bit in the upper portion of the state is dependent on every bit in the initial input. So there is no way to 'cancel' out the differential by any way short of guessing or knowing the key for the upper portion of the state. Furthermore there is at most a 1 in 256 chance that a such a pattern even exists at this stage.
 
 This is certainly encouraging, but the situation is not yet air-tight. If the attacker were to observe the state at this point, the AES operations could be reversed and the original key obtained. Once this was known it would be possible to force a collision. But of course we ensure that this intermediate state cannot be observed.
 
