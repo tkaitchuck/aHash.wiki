@@ -16,11 +16,11 @@ Updates to the state work as follows:
 
 Or for larger updates:
 1. The update is broken into two halves
-1. Each half is xored with a key.
-1. They are then "folded multiplied" with each other.
-1. The another key is added to the result
-1. It is then xored into the the prior state.
-1. A fixed rotation is applied to the state.
+2. Each half is xored with a key.
+3. They are then "folded multiplied" with each other.
+4. In parallel, another key is added to the prior state.
+5. Then the result of (3) and (4) are xored with each other to form the new state.
+6. A fixed rotation is applied to the new state.
 
 (Despite the additional complexity this is actually faster than performing the simpler update twice, because it is able to incorporate 128 bits of new data with a single multiply.)
 
